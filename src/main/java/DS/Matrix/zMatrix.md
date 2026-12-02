@@ -1,3 +1,5 @@
+![img.png](zImages/Logic.png)
+
 DFS
 
 ✅ Number of Islands
@@ -41,7 +43,3 @@ Validation
 ✅ Valid Sudoku
 
 ![img.png](zImages/img.png)
-
-![img_1.png](zImages/img_1.png)
-
-![img.png](zImages/img3.png)

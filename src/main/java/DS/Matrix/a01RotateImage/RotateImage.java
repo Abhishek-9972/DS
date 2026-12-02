@@ -2,6 +2,7 @@ package DS.Matrix.a01RotateImage;
 
 /**
  * https://leetcode.com/problems/rotate-image/description/
+ * Time complexity - O(n^2)
  */
 public class RotateImage {
     public void rotate(int[][] matrix) {
