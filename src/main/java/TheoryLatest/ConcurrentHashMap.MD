@@ -1,5 +1,8 @@
 ## ConcurrentHashMap
 
+![ConcurrentHashMap Interview Guide.png](Images/ConcurrentHashMap/ConcurrentHashMap%20Interview%20Guide.png)
+![ConcurrentHashMap_ How It Works.png](Images/ConcurrentHashMap/ConcurrentHashMap_%20How%20It%20Works.png)
+
 ![CHMp.png](Images/ConcurrentHashMap/CHMp.png)
 # ConcurrentHashMap — Put, Get, CAS, Treeification and Resizing (Java 8+)
 
