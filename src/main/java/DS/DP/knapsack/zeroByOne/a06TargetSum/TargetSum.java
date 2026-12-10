@@ -1,43 +1,28 @@
 package DS.DP.knapsack.zeroByOne.a06TargetSum;
 
 public class TargetSum {
-
     public int findTargetSumWays(int[] nums, int target) {
-
-        int totalSum = 0;
-
+        int sum = 0;
         for (int num : nums) {
-            totalSum += num;
+            sum += num;
         }
 
-        // Step 2: Target cannot be greater than total sum
-        // Step 3: (totalSum + target) must be even
-        if (Math.abs(target) > totalSum || (totalSum + target) % 2 != 0) {
+        // Fixes 2 and 3: impossible cases
+        if (Math.abs(target) > sum || (sum + target) % 2 != 0) {
             return 0;
         }
 
-        /*
-         * positiveSum - negativeSum = target
-         * positiveSum + negativeSum = totalSum
-
-         * positiveSum = (totalSum + target) / 2
-         */
-        int subsetSum = (totalSum + target) / 2;
-
-        return countSubset(nums, subsetSum);
+        int s1 = (sum + target) / 2;
+        return findSubset(nums, s1);
     }
 
-    private int countSubset(int[] nums, int sum) {
+    public int findSubset(int[] nums, int target) {
+        int[][] dp = new int[nums.length + 1][target + 1];
 
-        int n = nums.length;
-        int[][] dp = new int[n + 1][sum + 1];
+        dp[0][0] = 1; // Fix 1: only the base case
 
-        for (int i = 0; i < n + 1; i++) {
-            dp[i][0] = 1;
-        }
-
-        for (int i = 1; i < n + 1; i++) {
-            for (int j = 1; j < sum + 1; j++) {
+        for (int i = 1; i < nums.length + 1; i++) {
+            for (int j = 0; j < target + 1; j++) { // Fix 1: start from 0
                 if (nums[i - 1] <= j) {
                     dp[i][j] = dp[i - 1][j - nums[i - 1]] + dp[i - 1][j];
                 } else {
@@ -45,7 +30,6 @@ public class TargetSum {
                 }
             }
         }
-
-        return dp[n][sum];
+        return dp[nums.length][target];
     }
 }

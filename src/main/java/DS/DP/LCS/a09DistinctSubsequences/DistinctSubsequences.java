@@ -1,4 +1,4 @@
-package DS.DP.MISC.a12DistinctSubsequences;
+package DS.DP.LCS.a09DistinctSubsequences;
 
 /**
  * Time: O(m × n)
@@ -22,6 +22,7 @@ public class DistinctSubsequences {
 
             for (int j = 1; j <= n; j++) {
 
+                // If characters match, consider both including and excluding the current source character; otherwise, skip it.
                 if (s.charAt(i - 1) == t.charAt(j - 1)) {
 
                     dp[i][j] = dp[i - 1][j - 1] + dp[i - 1][j];
