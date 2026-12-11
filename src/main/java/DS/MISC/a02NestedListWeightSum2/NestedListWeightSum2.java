@@ -2,6 +2,9 @@ package DS.MISC.a02NestedListWeightSum2;
 
 import java.util.List;
 
+/**
+ * Just say for every element its [weight = maxDepth - depth + 1] => (maxDepth + 1) * sum - weighted
+ */
 class NestedListWeightSum2 {
     private int sum, weighted, maxDepth;
 
