@@ -1,4 +1,6 @@
-# DSA Problems Index
+# All DS Questions
+
+244 questions. Links point to the solution files, relative to this folder.
 
 ## Array
 
@@ -58,9 +60,7 @@
 - [ProductOfArrayExceptSelf](Array/PrefixSum/a02ProductOfArrayExceptSelf/ProductOfArrayExceptSelf.java)
 - [FindPivotIndex](Array/PrefixSum/a03FindPivotIndex/PivotIndex.java)
 
-### TwoPointers
-
-#### OppositeDirection
+### TwoPointers/OppositeDirection
 
 - [TwoSum02](Array/TwoPointers/OppositeDirection/a01TwoSum02/TwoSum02.java)
 - [ContainerWithMostWater](Array/TwoPointers/OppositeDirection/a02ContainerWithMostWater/ContainerWithMostWater.java)
@@ -74,12 +74,13 @@
 - [FourSum](Array/TwoPointers/OppositeDirection/a09FourSum/FourSum.java)
 - [TrappingRainWater](Array/TwoPointers/OppositeDirection/a10TrappingRainWater/TrappingRainWater.java)
 
-#### SameDirection
+### TwoPointers/sameDirection
 
 - [BackspaceStringCompare](Array/TwoPointers/sameDirection/a02BackspaceStringCompare/BackspaceStringCompare.java)
 - [BoatsToSavePeople](Array/TwoPointers/sameDirection/a03BoatsToSavePeople/BoatsToSavePeople.java)
 
 ## Backtracking
+
 - [Permutation](Backtracking/a01Permutation/Permutation.java)
 - [Permutation2](Backtracking/a02Permutation2/Permutation2.java)
 - [Combination](Backtracking/a03Combination/Combination.java)
@@ -92,29 +93,29 @@
 - [PalindromePartitioning](Backtracking/a10PalindromePartitioning/PalindromePartitioning.java)
 
 ## BinarySearch
+
 - [BinarySearch](BinarySearch/a00BinarySearch/BinarySearch.java)
-- [searchInsert](BinarySearch/a01BinarySearch/searchInsert/SearchInsertPosition.java)
+- BinarySearch — [searchInsert](BinarySearch/a01BinarySearch/searchInsert/SearchInsertPosition.java)
 - [SearchInRotatedSortedArray](BinarySearch/a02SearchInRotatedSortedArray/SearchInRotatedSortedArray.java)
 - [FirstAndLastPositionInSortedArray](BinarySearch/a03FirstAndLastPositionInSortedArray/FirstAndLastPositionInSortedArray.java)
 - [IndexOfRotateSortedArray](BinarySearch/a05IndexOfRotateSortedArray/IndexOfRotatedSortedArray.java)
-- [findPeakElement](BinarySearch/a07findPeakElement/PeakElement.java)
+- [CountOfElementInRotatedSorted](BinarySearch/a06countOfElementInRotatedSorted/CountOfElementInRotatedSortedArray.md)
+- [FindPeakElement](BinarySearch/a07findPeakElement/PeakElement.java)
 - [CeilOfAnElement](BinarySearch/a08CeilOfAnElement/CeilOfAnElement.java)
 - [FloorOfElement](BinarySearch/a09FloorOfElement/FloorOfAnElement.java)
-- [minimumDifferenceElement](BinarySearch/a10minimumDifferenceElement/MinimumDiffElement.java)
+- [MinimumDifferenceElement](BinarySearch/a10minimumDifferenceElement/MinimumDiffElement.java)
 - [FirstBadVersion](BinarySearch/a11FirstBadVersion/FirstBadVersion.java)
 - [TimeBasedKeyValueStore](BinarySearch/a12TimeBasedKeyValueStore/TimeBasedKeyValueStore.java)
 - [SquareRootOfANumber](BinarySearch/a13SquareRootOfANumber/SquareRoot.java)
 
 ## BinaryTree
-- [PreOrderTraversal](BinaryTree/a01Traversal/a01PreOrderTraversal/PreOrderTraversal.java)
-- [InOrderTraversal](BinaryTree/a01Traversal/a02InOrderTraversal/InorderTraversal.java)
-- [PostOrderTraversal](BinaryTree/a01Traversal/a03PostOrderTraversal/PostOrderTraversal.java)
+
 - [Traversal](BinaryTree/a01Traversal/TreeNode.java)
 - [MaximumDepthOfBinaryTree](BinaryTree/a02MaximumDepthOfBinaryTree/MaximumDepthOfBinaryTree.java)
 - [SameTree](BinaryTree/a03SameTree/SameTree.java)
 - [SymmetricTree](BinaryTree/a04SymmetricTree/SymmetricTree.java)
 - [BinaryTreeLevelOrderTraversal](BinaryTree/a05BinaryTreeLevelOrderTraversal/BinaryTreeLevelOrderTraversal.java)
-- [aBinaryZigZagLevelOrderTraversal](BinaryTree/a06aBinaryZigZagLevelOrderTraversal/BinaryTreeZigzagLevelOrderTraversal.java)
+- [BinaryZigZagLevelOrderTraversal](BinaryTree/a06aBinaryZigZagLevelOrderTraversal/BinaryTreeZigzagLevelOrderTraversal.java)
 - [MinimumDepthOfBinaryTree](BinaryTree/a07MinimumDepthOfBinaryTree/MinimumDepthOfBinaryTree.java)
 - [BalancedBinaryTree](BinaryTree/a08BalancedBinaryTree/BalancedBinaryTree.java)
 - [ValidateBinarySearchTree](BinaryTree/a09ValidateBinarySearchTree/ValidateBinarySearchTree.java)
@@ -141,44 +142,42 @@
 - [BinaryTreeZigZagTraversal](BinaryTree/a29BinaryTreeZigZagTraversal/ZigZagTraversal.java)
 - [TopView](BinaryTree/a29TopView/TopViewBT.java)
 - [BottomView](BinaryTree/a30BottomView/BottomViewBT.java)
+- [HouseRobber03](BinaryTree/a31HouseRobber03/HouseRobber3.java)
+- [SecondMinBinaryTree](BinaryTree/a32SecondMinBinaryTree/SecondMinNode.java)
+- [BinaryTreeUpsideDown](BinaryTree/a33BinaryTreeUpsideDown/BinaryTreeUpsideDown.java)
+- [BinarySearchTreeValues2](BinaryTree/a34BinarySearchTreeValues2/BinarySearchTreeValues2.java)
+- [MinimumCamera](BinaryTree/a35MinimumCamera/MinimumCamera.java)
+- [UniqueBinarySearchTree](BinaryTree/a57UniqueBinarySearchTree/UniqueBinarySearchTree.java)
 - [BinaryTreeLevelOrderTraversal02](BinaryTree/a510BinaryTreeLevelOrderTraversal02/BinaryTreeLevelOrderTraversal02.java)
 - [SiblingNode](BinaryTree/a528SiblingNode/SiblingNode.java)
-- [UniqueBinarySearchTree](BinaryTree/a57UniqueBinarySearchTree/UniqueBinarySearchTree.java)
 
 ## DP
 
-### Knapsack
+### knapsack/zeroByOne
 
-#### ZeroByOne
-
-- [zeroByOne](DP/knapsack/zeroByOne/a01zeroByOne/KnapsackTabulation.java)
-- [zeroByOne](DP/knapsack/zeroByOne/a01zeroByOne/KnapsackZeroByOne.java)
-- [zeroByOne](DP/knapsack/zeroByOne/a01zeroByOne/MemoizationKnapsack.java)
+- [ZeroByOne](DP/knapsack/zeroByOne/a01zeroByOne/KnapsackZeroByOne.java) · [MemoizationKnapsack](DP/knapsack/zeroByOne/a01zeroByOne/MemoizationKnapsack.java) · [KnapsackTabulation](DP/knapsack/zeroByOne/a01zeroByOne/KnapsackTabulation.java)
 - [SubsetProblem](DP/knapsack/zeroByOne/a02SubsetProblem/SubsetProblem.java)
 - [EqualSumPartition](DP/knapsack/zeroByOne/a03EqualSumPartition/EqualSumPartition.java)
 - [CountSubset](DP/knapsack/zeroByOne/a04CountSubset/SubsetProblem.java)
 - [CountSubsetDiff](DP/knapsack/zeroByOne/a05CountSubsetDiff/CountSubsetDiff.java)
 - [TargetSum](DP/knapsack/zeroByOne/a06TargetSum/TargetSum.java)
 
-#### Unbounded
-
-- [coinChange1](DP/knapsack/unbounded/coinChange/coinChange1/MinNoOfCoins.java)
-- [coinChange2](DP/knapsack/unbounded/coinChange/coinChange2/CoinChange2.java)
-- [unbounded](DP/knapsack/unbounded/unbounded/UnboundedKnapsack.java)
-
 ### LCS
 
-- [longestCommonSubsequence](DP/LCS/a01longestCommonSubsequence/LongestCommonSubsequence.java)
-- [longestCommonSubString](DP/LCS/a02longestCommonSubString/LongestCommonSubString.java)
-- [shortestCommonSupersequence](DP/LCS/a03shortestCommonSupersequence/ShortestCommonSuperSequence.java)
+- [LongestCommonSubsequence](DP/LCS/a01longestCommonSubsequence/LongestCommonSubsequence.java)
+- [LongestCommonSubString](DP/LCS/a02longestCommonSubString/LongestCommonSubString.java)
+- [ShortestCommonSupersequence](DP/LCS/a03shortestCommonSupersequence/ShortestCommonSuperSequence.java)
 - [LongestPalindromicSubSequence](DP/LCS/a04LongestPalindromicSubSequence/LongestPalindromicSubsequence.java)
-- [longestRepeatingSubsequence](DP/LCS/a05longestRepeatingSubsequence/LongestRepeatingSubsequence.java)
-- [minimumInsertionAndDeletion](DP/LCS/a06minimumInsertionAndDeletion/MinimumInsertionAndDeletion.java)
+- [LongestRepeatingSubsequence](DP/LCS/a05longestRepeatingSubsequence/LongestRepeatingSubsequence.java)
+- [MinimumInsertionAndDeletion](DP/LCS/a06minimumInsertionAndDeletion/MinimumInsertionAndDeletion.java)
+- [WildcardPatternMatching](DP/LCS/a07WildcardPatternMatching/WildcardPatternMatching.java)
+- [RegularExpressionMatching](DP/LCS/a08RegularExpressionMatching/RegularExpressionMatching.java)
+- [DistinctSubsequences](DP/LCS/a09DistinctSubsequences/DistinctSubsequences.java)
+- [InterleavingString](DP/LCS/a10InterleavingString/InterleavingString.java)
 
 ### MISC
 
 - [LongestIncreasingSubsequence](DP/MISC/a02LongestIncreasingSubsequence/LongestIncreasingSubsequence.java)
-- [Optimized](DP/MISC/a02LongestIncreasingSubsequence/Optimized/LongestIncreasingSubsequence2.java)
 - [ClimbingStairs](DP/MISC/a03ClimbingStairs/ClimbingStairs.java)
 - [HouseRobber01](DP/MISC/a04HouseRobber01/HouseRobber1.java)
 - [HouseRobber02](DP/MISC/a05HouseRobber02/HouseRobber2.java)
@@ -188,30 +187,40 @@
 - [WordBreak](DP/MISC/a09WordBreak/WordBreak.java)
 - [EditDistance](DP/MISC/a10EditDistance/EditDistance.java)
 - [DecodeWays](DP/MISC/a11DecodeWays/DecodeWays.java)
-- [DistinctSubsequences](DP/MISC/a12DistinctSubsequences/DistinctSubsequences.java)
 - [Stock3](DP/MISC/a13Stock3/Stock3.java)
 - [Stock4](DP/MISC/a14Stock4/Stock4.java)
 
 ## Graph
 
+### adjacencyList
+
+- [DFS](Graph/adjacencyList/a01dfs/GraphProblems.java)
+- [BFS](Graph/adjacencyList/a02bfs/GraphProblems.java)
+- Connected — [directed](Graph/adjacencyList/a03connected/directed/GraphProblems.java) · [undirected](Graph/adjacencyList/a03connected/undirected/GraphProblems.java)
+- ConnectedComponentsCount — [unidirected](Graph/adjacencyList/a04connectedComponentsCount/unidirected/GraphProblems.java)
+- SourceToDestinationRecheable — [directed](Graph/adjacencyList/a05sourceToDestinationRecheable/directed/GraphProblems.java) · [unidirected](Graph/adjacencyList/a05sourceToDestinationRecheable/unidirected/GraphProblems.java)
+- HasCycle — [directed](Graph/adjacencyList/a06hasCycle/directed/GraphProblems.java) · [undirected](Graph/adjacencyList/a06hasCycle/undirected/GraphProblems.java)
 - [CourseSchedule](Graph/adjacencyList/a07CourseSchedule/CourseSchedule1.java)
 - [CourseSchedule2](Graph/adjacencyList/a07zCourseSchedule2/CourseSchedule2.java)
-- [topologicalSort](Graph/adjacencyList/a08topologicalSort/Graph.java)
+- [TopologicalSort](Graph/adjacencyList/a08topologicalSort/GraphProblems.java)
+- [Distance](Graph/adjacencyList/a09distance/misc.html)
 - [CloneGraph](Graph/adjacencyList/a10CloneGraph/CloneGraph.java)
 - [GraphValidTree](Graph/adjacencyList/a11GraphValidTree/GraphValidTree.java)
 - [NoOfConnectedComponentsUndirectedGraph](Graph/adjacencyList/a12NoOfConnectedComponentsUndirectedGraph/NumberOfConnectedComponents.java)
 
 ## Heap
-- [kthLargestInArray](Heap/a01kthLargestInArray/KthLargest.java)
-- [kthSmallestInArray](Heap/a02kthSmallestInArray/KthSmallestInArray.java)
-- [sortNearbySortedArray](Heap/a03sortNearbySortedArray/SortNearBySortedArray.java)
-- [closestNumbers](Heap/a04closestNumbers/ClosestNumbers.java)
-- [topKFrequentNumbers](Heap/a05topKFrequentNumbers/TopKFrequentNumbers.java)
-- [sortFrequency](Heap/a06sortFrequency/SortFrequency.java)
+
+- [KthLargestInArray](Heap/a01kthLargestInArray/KthLargest.java)
+- [KthSmallestInArray](Heap/a02kthSmallestInArray/KthSmallestInArray.java)
+- [SortNearbySortedArray](Heap/a03sortNearbySortedArray/SortNearBySortedArray.java)
+- [ClosestNumbers](Heap/a04closestNumbers/ClosestNumbers.java)
+- [TopKFrequentNumbers](Heap/a05topKFrequentNumbers/TopKFrequentNumbers.java)
+- [SortFrequency](Heap/a06sortFrequency/SortFrequency.java)
 - [FindKPairsWithSmallestSum](Heap/a07FindKPairsWithSmallestSum/FindKPairsWithSmallestSum.java)
-- [findMedianOfDataStream](Heap/a08findMedianOfDataStream/MedianOfDataStream.java)
+- [FindMedianOfDataStream](Heap/a08findMedianOfDataStream/MedianOfDataStream.java)
 
 ## Intervals
+
 - [SummaryRanges](Intervals/a01SummaryRanges/SummaryRanges.java)
 - [MergeIntervals](Intervals/a02MergeIntervals/MergeIntervals.java)
 - [InsertIntervals](Intervals/a03InsertIntervals/InsertIntervals.java)
@@ -220,6 +229,7 @@
 - [NonOverlappingIntervals](Intervals/a06NonOverlappingIntervals/NonOverlappingIntervals.java)
 
 ## LinkedList
+
 - [AddTwoNumbers](LinkedList/a01AddTwoNumbers/AddTwoNumbers.java)
 - [RemoveNthNodeFromEndOfList](LinkedList/a02RemoveNthNodeFromEndOfList/RemoveNode.java)
 - [MergeTwoSortedLists](LinkedList/a03MergeTwoSortedLists/MergeTwoSortedList.java)
@@ -236,12 +246,12 @@
 - [OddEvenList](LinkedList/a14OddEvenList/OddEvenList.java)
 - [MiddleOfLinkedList](LinkedList/a15MiddleOfLinkedList/MiddleOfLinkedList.java)
 - [DesignCircularQueue](LinkedList/a16DesignCircularQueue/MyCircularQueue.java)
-- [DesignCircularDeque](LinkedList/a17DesignCircularDeque/MyCircularDeque.java)
+- [DesignCircularDeque](LinkedList/a17DesignCircularDeque/MyCircularDeque.java) · [MyCircularDeque1](LinkedList/a17DesignCircularDeque/MyCircularDeque1.java)
 - [MergeInBetweenLinkedList](LinkedList/a18MergeInBetweenLinkedList/MergeInBetweenLinkedLists.java)
 - [ReorderList](LinkedList/a19ReorderList/ReorderList.java)
-- [LinkedList](LinkedList/ListNode.java)
 
 ## Matrix
+
 - [RotateImage](Matrix/a01RotateImage/RotateImage.java)
 - [SprialMatrix](Matrix/a02SprialMatrix/SpiralMatrix.java)
 - [SpiralMatrix2](Matrix/a03SpiralMatrix2/SpiralMatrix2.java)
@@ -256,53 +266,57 @@
 - [RottingOrange](Matrix/a11RottingOrange/RottingOrange.java)
 - [ShortestPathInBinaryMatrix](Matrix/a12ShortestPathInBinaryMatrix/ShortestPathInBinaryMatrix.java)
 - [PathWithMaximumGold](Matrix/a13PathWithMaximumGold/PathWithMaximumGold.java)
+- [ZoomInMatrix](Matrix/a14ZoomInMatrix/Problem1.java)
 - [Search2DMatrix](Matrix/a15Search2DMatrix/Search2dMatrix.java)
 - [SurroundedRegions](Matrix/a16SurroundedRegions/SurroundedRegions.java)
 
-## multithreading
-- [Abc3Times](multithreading/Abc3Times/ABCPrinter.java)
-- [Abc3Times](multithreading/Abc3Times/Main.java)
-- [deadlock](multithreading/deadlock/MyDeadLock.java)
+## MISC
+
+- [MergeAlternatively](MISC/a01MergeAlternatively/MergeAlternatively.java)
+- [NestedListWeightSum2](MISC/a02NestedListWeightSum2/NestedListWeightSum2.java)
+- [FindTheCelebrity](MISC/a03FindTheCelebrity/FindCelebrity.java)
+- [ShortestWordDistance2](MISC/a04ShortestWordDistance2/ShortestWordDistance2.java)
+- [ExclusiveTimeByFunction](MISC/a05ExclusiveTimeByFunction/ExclusiveTimeByFunction.java)
+- [AllO1DataStructure](MISC/a06AllO1DataStructure/AllOne.java)
+- [CapacityToShipPackagesWithinNDays](MISC/a07CapacityToShipPackagesWithinNDays/CapacityToShipPackages.java)
+
+## Multithreading
+
+- [Abc3Times](multithreading/Abc3Times/ABCPrinter.java) · [Main](multithreading/Abc3Times/Main.java)
+- [Deadlock](multithreading/deadlock/MyDeadLock.java)
 - [FizzBuzzThread](multithreading/FizzBuzzThread/FizzBuzzThread.java)
-- [Bkp](multithreading/printEvenOdd/Bkp/Main.java)
-- [Bkp](multithreading/printEvenOdd/Bkp/Printer.java)
-- [Bkp](multithreading/printEvenOdd/Bkp/TakeEvenOdd.java)
-- [printEvenOdd](multithreading/printEvenOdd/Main.java)
-- [printEvenOdd](multithreading/printEvenOdd/OddEvenPrinter.java)
-- [printFooBar](multithreading/printFooBar/FooBar.java)
-- [producerConsumerProblem](multithreading/producerConsumerProblem/Consumer.java)
-- [producerConsumerProblem](multithreading/producerConsumerProblem/Producer.java)
-- [producerConsumerProblem](multithreading/producerConsumerProblem/ProducerConsumerPattern.java)
-- [zeroEvenOdd](multithreading/zeroEvenOdd/ZeroEvenOdd.java)
+- [PrintEvenOdd](multithreading/printEvenOdd/OddEvenPrinter.java) · [Main](multithreading/printEvenOdd/Main.java)
+- [PrintFooBar](multithreading/printFooBar/FooBar.java)
+- [ProducerConsumerProblem](multithreading/producerConsumerProblem/ProducerConsumerPattern.java) · [Producer](multithreading/producerConsumerProblem/Producer.java) · [Consumer](multithreading/producerConsumerProblem/Consumer.java)
+- [ZeroEvenOdd](multithreading/zeroEvenOdd/ZeroEvenOdd.java)
 
 ## Queue
-- [LRUCache](Queue/LRUCache/LRUCache.java)
+
 - [QueueImpl](Queue/QueueImpl.java)
 - [VirtualQueue](Queue/VirtualQueue.java)
+- [LRUCache](Queue/LRUCache/LRUCache.java)
 
 ## SlidingWindow
+
 - [MaxSumSubarrayOfSizeK](SlidingWindow/a01MaxSumSubarrayOfSizeK/SlidingWindow.java)
 - [MaximumOfSubarrayOfSizeK](SlidingWindow/a03MaximumOfSubarrayOfSizeK/SlidingWindow.java)
 - [MinimumWindowSubstring](SlidingWindow/a05MinimumWindowSubstring/MinimumWindowSubstring.java)
 - [FindAllAnagramsInString](SlidingWindow/a06FindAllAnagramsInString/FindAllAnagramsInAString.java)
 - [LongestRepeatingCharacterReplacement](SlidingWindow/a07LongestRepeatingCharacterReplacement/LongestRepeatingCharacterReplacement.java)
-- [LongestSubarrayOfSumK](SlidingWindow/Bkp/a02NegativeNumberinWindowOfK/a04LongestSubarrayOfSumK/LongestSubArrayOfSumK.java)
-- [NegativeNumberinWindowOfK](SlidingWindow/Bkp/a02NegativeNumberinWindowOfK/FirstNegativeNumber.java)
-
-## sorting
-- [bubbleSort](sorting/bubbleSort/BubbleSort.java)
-- [insertionSort](sorting/insertionSort/InsertionSort.java)
-- [mergeSort](sorting/mergeSort/MergeSort.java)
-- [selectionSort](sorting/selectionSort/SelectionSort.java)
+- [MaxConsecutive3](SlidingWindow/a08MaxConsecutive3/MaxConsecutive3.java)
 
 ## Stack
+
 - [ValidParantheses](Stack/a01ValidParantheses/ValidParanthesis.java)
-- [minStack](Stack/a02minStack/MinStack.java)
+- [MinStack](Stack/a02minStack/MinStack.java)
+- DailyTemperatures — *no solution file yet*
 - [BasicCalculator](Stack/a04BasicCalculator/BasicCalculator.java)
 - [DecodeString](Stack/a05DecodeString/DecodeString.java)
 - [StackUsingQueue](Stack/a06StackUsingQueue/StackUsingQueue.java)
+- [LongestValidParanthesis](Stack/a07LongestValidParanthesis/LongestValidParentheses.java)
 
 ## String
+
 - [ValidPalindrome](String/a01ValidPalindrome/ValidPalindrome.java)
 - [ValidAnagram](String/a02ValidAnagram/ValidAnagram.java)
 - [RansomNote](String/a03RansomNote/RansomNote.java)
@@ -315,22 +329,6 @@
 - [PalindromicSubstrings](String/a10PalindromicSubstrings/PalindromicSubstrings.java)
 
 ## Trie
+
 - [ImplementTrie](Trie/a01ImplementTrie/Trie.java)
 - [DesignAddAndSearchWordsDataStructure](Trie/a02DesignAddAndSearchWordsDataStructure/WordDictionary.java)
-
-### LLD
-
-CircuitBreaker
-![circuit_breaker_lld.svg](../LLD/CircuitBreaker/circuit_breaker_lld.svg)
-
-LibraryManagement
-![library_management_lld.svg](../LLD/library_management_lld.svg)
-
-Parking Lot
-![parking_lot_lld.svg](../LLD/parking_lot_lld.svg)
-
-PaymentSystem
-![payment_system_lld.svg](../LLD/payment_system_lld.svg)
-
-IP Address Filter
-![ip_address_filter_lld.svg](../LLD/ip_address_filter_lld.svg)
