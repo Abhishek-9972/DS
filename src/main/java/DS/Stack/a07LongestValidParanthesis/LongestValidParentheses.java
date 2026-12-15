@@ -2,6 +2,7 @@ package DS.Stack.a07LongestValidParanthesis;
 
 import java.util.Stack;
 
+//Time: O(n). Space: O(n).
 public class LongestValidParentheses {
     public int longestValidParentheses(String s) {
         Stack<Integer> stack = new Stack<>();
