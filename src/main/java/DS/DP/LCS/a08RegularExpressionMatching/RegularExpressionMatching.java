@@ -37,6 +37,7 @@ public class RegularExpressionMatching {
                     // Case 2: '*' matches one or more occurrences
                     char prev = p.charAt(j - 2);
 
+                    // Case 2: x* eats sc (if x is '.' or sc) and stays to eat more → dp[i-1][j]
                     if (prev == '.' || prev == sc) {
                         dp[i][j] = dp[i][j] ||
                                 dp[i - 1][j];
