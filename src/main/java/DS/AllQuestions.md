@@ -228,6 +228,7 @@
 - [MeetingRooms2](Intervals/a05MeetingRooms2/MeetingRooms2.java)
 - [NonOverlappingIntervals](Intervals/a06NonOverlappingIntervals/NonOverlappingIntervals.java)
 - [DailyTemperatures](Intervals/a07DailyTemperatures/DailyTemperatures.java)
+- [LargestRectangleInHistogram](Intervals/a08LargestRectangleInHistogram/LargestRectangleInHistogram.java)
 
 ## LinkedList
 
