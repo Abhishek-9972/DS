@@ -17,6 +17,7 @@
 - [SearchInRotatedSortedArray](Array/BinarySearch/a03SearchInRotatedSortedArray/SearchInRotatedSortedArray.java)
 - [MinimumInSortedArray](Array/BinarySearch/a04MinimumInSortedArray/MinimumInSortedArray.java)
 - [MedianOfTwoSortedArray](Array/BinarySearch/a05MedianOfTwoSortedArray/MedianOfTwoSortedArrays.java)
+- [Median]
 
 ### Greedy
 
@@ -207,6 +208,7 @@
 - [CloneGraph](Graph/adjacencyList/a10CloneGraph/CloneGraph.java)
 - [GraphValidTree](Graph/adjacencyList/a11GraphValidTree/GraphValidTree.java)
 - [NoOfConnectedComponentsUndirectedGraph](Graph/adjacencyList/a12NoOfConnectedComponentsUndirectedGraph/NumberOfConnectedComponents.java)
+- [WordLadder](Graph/adjacencyList/a13WordLadder/WordLadder.java)
 
 ## Heap
 
@@ -249,6 +251,7 @@
 - [DesignCircularDeque](LinkedList/a17DesignCircularDeque/MyCircularDeque.java) · [MyCircularDeque1](LinkedList/a17DesignCircularDeque/MyCircularDeque1.java)
 - [MergeInBetweenLinkedList](LinkedList/a18MergeInBetweenLinkedList/MergeInBetweenLinkedLists.java)
 - [ReorderList](LinkedList/a19ReorderList/ReorderList.java)
+- [CopyListWithRandomPointer](LinkedList/a20CopyListWithRandomPointer/CopyListWithRandomPointer.java)
 
 ## Matrix
 
