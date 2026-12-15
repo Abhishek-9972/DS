@@ -1,4 +1,4 @@
-package DS.Intervals.a07DailyTemperatures;
+package DS.Stack.a09DailyTemperatures;
 
 import java.util.Stack;
 

@@ -1,4 +1,4 @@
-package DS.Intervals.a08LargestRectangleInHistogram;
+package DS.Stack.a08LargestRectangleInHistogram;
 
 import java.util.Stack;
 

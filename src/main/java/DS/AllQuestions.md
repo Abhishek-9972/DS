@@ -227,8 +227,6 @@
 - [MeetingRooms1](Intervals/a04MeetingRooms1/MeetingRooms1.java)
 - [MeetingRooms2](Intervals/a05MeetingRooms2/MeetingRooms2.java)
 - [NonOverlappingIntervals](Intervals/a06NonOverlappingIntervals/NonOverlappingIntervals.java)
-- [DailyTemperatures](Intervals/a07DailyTemperatures/DailyTemperatures.java)
-- [LargestRectangleInHistogram](Intervals/a08LargestRectangleInHistogram/LargestRectangleInHistogram.java)
 
 ## LinkedList
 
@@ -317,6 +315,8 @@
 - [DecodeString](Stack/a05DecodeString/DecodeString.java)
 - [StackUsingQueue](Stack/a06StackUsingQueue/StackUsingQueue.java)
 - [LongestValidParanthesis](Stack/a07LongestValidParanthesis/LongestValidParentheses.java)
+- [DailyTemperatures](Stack/a09DailyTemperatures/DailyTemperatures.java)
+- [LargestRectangleInHistogram](Stack/a08LargestRectangleInHistogram/LargestRectangleInHistogram.java)
 
 ## String
 

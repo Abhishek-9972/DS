@@ -6,7 +6,7 @@ public class LongestValidParentheses {
     public int longestValidParentheses(String s) {
         Stack<Integer> stack = new Stack<>();
         stack.push(-1);                          // index just before a valid stretch
-        int best = 0;
+        int max = 0;
 
         for (int i = 0; i < s.length(); i++) {
             if (s.charAt(i) == '(') {
@@ -16,10 +16,10 @@ public class LongestValidParentheses {
                 if (stack.isEmpty()) {
                     stack.push(i);               // unmatched ')': new bottom
                 } else {
-                    best = Math.max(best, i - stack.peek());
+                    max = Math.max(max, i - stack.peek());
                 }
             }
         }
-        return best;
+        return max;
     }
 }
