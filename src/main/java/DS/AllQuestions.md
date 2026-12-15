@@ -227,6 +227,7 @@
 - [MeetingRooms1](Intervals/a04MeetingRooms1/MeetingRooms1.java)
 - [MeetingRooms2](Intervals/a05MeetingRooms2/MeetingRooms2.java)
 - [NonOverlappingIntervals](Intervals/a06NonOverlappingIntervals/NonOverlappingIntervals.java)
+- [DailyTemperatures](Intervals/a07DailyTemperatures/DailyTemperatures.java)
 
 ## LinkedList
 
