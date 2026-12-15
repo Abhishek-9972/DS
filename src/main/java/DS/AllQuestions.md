@@ -313,7 +313,6 @@
 
 - [ValidParantheses](Stack/a01ValidParantheses/ValidParanthesis.java)
 - [MinStack](Stack/a02minStack/MinStack.java)
-- DailyTemperatures — *no solution file yet*
 - [BasicCalculator](Stack/a04BasicCalculator/BasicCalculator.java)
 - [DecodeString](Stack/a05DecodeString/DecodeString.java)
 - [StackUsingQueue](Stack/a06StackUsingQueue/StackUsingQueue.java)
